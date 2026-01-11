@@ -1,0 +1,56 @@
+name: "Transfopower Inter-Departmental Communication"
+version: "1.0.0"
+description: "Structured communication framework for cross-functional collaboration at Transfopower Industries Private Limited"
+author: "Syed Asad Zulfiqar"
+license: "MIT"
+tags: ["communication", "collaboration", "cross-functional", "project-management", "coordination"]
+
+config:
+  required_fields:
+    - sender_department
+    - recipient_department
+    - communication_type
+    - urgency_level
+    - subject_matter
+    - stakeholders
+    - deadline
+
+functions:
+  - name: "draft_cross_dept_message"
+    description: "Creates professional inter-departmental communication with appropriate tone and structure"
+
+  - name: "identify_stakeholders"
+    description: "Determines all relevant parties who need to be involved in the communication"
+
+  - name: "schedule_coordination_meeting"
+    description: "Organizes meetings between departments to address complex issues"
+
+  - name: "track_communication_outcome"
+    description: "Monitors and follows up on the results of inter-departmental communications"
+
+workflow:
+  - step: "Requirement Analysis"
+    action: "identify_communication_need"
+    required_inputs: ["sender_department", "recipient_department", "subject_matter"]
+
+  - step: "Stakeholder Mapping"
+    action: "determine_participants"
+    required_inputs: ["stakeholders", "urgency_level"]
+
+  - step: "Message Composition"
+    action: "create_structured_communication"
+    required_inputs: ["communication_type", "desired_outcome"]
+
+  - step: "Distribution"
+    action: "send_via_appropriate_channel"
+    required_inputs: ["deadline", "urgency_level"]
+
+  - step: "Follow-up"
+    action: "monitor_response_and_resolution"
+    required_inputs: ["expected_timeline", "success_criteria"]
+
+metrics:
+  - response_time
+  - resolution_efficiency
+  - cross_dept_satisfaction_score
+  - project_delay_reduction

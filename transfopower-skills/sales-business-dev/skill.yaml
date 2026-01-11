@@ -1,0 +1,53 @@
+name: "Transfopower Sales & Business Development"
+version: "1.0.0"
+description: "Streamlined sales and business development workflow for Transfopower Industries Private Limited"
+author: "Syed Asad Zulfiqar"
+license: "MIT"
+tags: ["sales", "business-development", "lead-generation", "crm", "pipeline"]
+
+config:
+  required_fields:
+    - company_name
+    - contact_person
+    - position
+    - email
+    - phone
+    - industry_sector
+    - potential_value
+    - timeline
+
+functions:
+  - name: "generate_prospect_profile"
+    description: "Creates a comprehensive prospect profile for business development"
+
+  - name: "create_sales_proposal"
+    description: "Generates a tailored sales proposal based on prospect needs"
+
+  - name: "track_pipeline_stage"
+    description: "Updates and tracks the current stage of prospects in the pipeline"
+
+  - name: "follow_up_reminder"
+    description: "Creates follow-up reminders and schedules next steps"
+
+workflow:
+  - step: "Prospect Identification"
+    action: "gather_prospect_data"
+    required_inputs: ["company_name", "industry_sector"]
+
+  - step: "Needs Analysis"
+    action: "analyze_requirements"
+    required_inputs: ["potential_value", "timeline"]
+
+  - step: "Proposal Creation"
+    action: "generate_custom_proposal"
+    required_inputs: ["contact_person", "position", "email"]
+
+  - step: "Pipeline Tracking"
+    action: "update_crm_status"
+    required_inputs: ["current_stage", "next_action_date"]
+
+metrics:
+  - leads_generated
+  - conversion_rate
+  - average_deal_size
+  - pipeline_velocity

@@ -1,0 +1,56 @@
+name: "Transfopower Negotiation"
+version: "1.0.0"
+description: "Structured negotiation framework for contracts and deals at Transfopower Industries Private Limited"
+author: "Syed Asad Zulfiqar"
+license: "MIT"
+tags: ["negotiation", "contracts", "deals", "agreements", "commercial"]
+
+config:
+  required_fields:
+    - counterparty
+    - deal_value
+    - key_terms
+    - negotiation_points
+    - acceptable_range
+    - deadline
+    - stakeholders
+
+functions:
+  - name: "prepare_negotiation_strategy"
+    description: "Develops a comprehensive negotiation strategy based on objectives and constraints"
+
+  - name: "analyze_counterparty_position"
+    description: "Analyzes the opposing party's position, interests, and potential concessions"
+
+  - name: "evaluate_concession_options"
+    description: "Evaluates potential concession packages and trade-offs"
+
+  - name: "document_agreement_terms"
+    description: "Records agreed terms and creates formal agreement outline"
+
+workflow:
+  - step: "Preparation"
+    action: "define_objectives"
+    required_inputs: ["deal_value", "key_terms", "acceptable_range"]
+
+  - step: "Research"
+    action: "gather_intelligence"
+    required_inputs: ["counterparty", "stakeholders"]
+
+  - step: "Strategy Formulation"
+    action: "create_bargaining_position"
+    required_inputs: ["negotiation_points", "deadline"]
+
+  - step: "Execution"
+    action: "conduct_negotiation"
+    required_inputs: ["concession_plan", "walkaway_point"]
+
+  - step: "Closure"
+    action: "finalize_agreement"
+    required_inputs: ["agreed_terms", "implementation_schedule"]
+
+metrics:
+  - value_improvement_percentage
+  - terms_favorability_score
+  - negotiation_duration
+  - relationship_impact_assessment

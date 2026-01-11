@@ -1,0 +1,55 @@
+# Dependencies and packages
+node_modules/
+*.egg-info/
+dist/
+build/
+__pycache__/
+*.pyc
+
+# Environment specific
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+venv/
+env/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+.directory
+.Trashes
+*.swp
+*.swo
+
+# Editor specific
+.vscode/
+.idea/
+*.tmproj
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+logs/
+*.log
+
+# Local configuration
+.config/
+.claude/settings.local.json
+
+# Temporary files
+*.tmp
+*.temp
+.DS_Store
+*.bak
+
+# Ignore everything in the transfopower-skills directory except the specific skill folders
+!transfopower-skills/
+transfopower-skills/*/
+!transfopower-skills/sales-business-dev/
+!transfopower-skills/negotiation/
+!transfopower-skills/inter-dept-comm/
+!transfopower-skills/README.md
